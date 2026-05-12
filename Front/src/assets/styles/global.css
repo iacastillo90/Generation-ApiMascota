@@ -1,0 +1,115 @@
+/* ───────────────────────────────────────────────────
+   IMPORTACIÓN DE TIPOGRAFÍA MODERNA
+─────────────────────────────────────────────────── */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap');
+
+/* ───────────────────────────────────────────────────
+   RESET CSS
+─────────────────────────────────────────────────── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ───────────────────────────────────────────────────
+   VARIABLES CSS: Nueva Paleta Atractiva y Vibrante
+─────────────────────────────────────────────────── */
+:root {
+  /* Paleta Vibrante */
+  --primary: #FF6B6B;         /* Coral Vibrante */
+  --primary-dark: #EE5253;    
+  --secondary: #4ECDC4;       /* Turquesa */
+  --accent: #FFE66D;          /* Amarillo Sol */
+  --dark: #292F36;            /* Gris Oscuro / Texto */
+  --light: #F7FFF7;           /* Blanco Roto / Fondo */
+  
+  --danger: #FF4757;
+  --success: #2ED573;
+  --warning: #FFA502;
+
+  /* Superficies */
+  --bg: #F8F9FA;
+  --surface: #FFFFFF;
+  --surface-hover: #F1F2F6;
+
+  /* Texto */
+  --text: #2F3542;
+  --text-muted: #747D8C;
+
+  /* Bordes y Sombras */
+  --border: #DFE4EA;
+  --radius: 20px;
+  --radius-sm: 10px;
+  --radius-lg: 30px;
+
+  --shadow-sm: 0 4px 10px rgba(0, 0, 0, 0.05);
+  --shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 20px 40px rgba(0, 0, 0, 0.12);
+  --shadow-hover: 0 15px 35px rgba(255, 107, 107, 0.2);
+
+  --font: 'Outfit', sans-serif;
+  --transition: 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+/* ───────────────────────────────────────────────────
+   BASE
+─────────────────────────────────────────────────── */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font);
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* ───────────────────────────────────────────────────
+   CONTENEDOR
+─────────────────────────────────────────────────── */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* ───────────────────────────────────────────────────
+   UTILIDADES
+─────────────────────────────────────────────────── */
+.section-padding {
+  padding: 6rem 0;
+}
+
+.title-badge {
+  display: inline-block;
+  padding: 0.5rem 1.5rem;
+  background: rgba(78, 205, 196, 0.1);
+  color: var(--secondary);
+  border-radius: 50px;
+  font-weight: 700;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 1rem;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--primary);
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary-dark);
+}
