@@ -1,0 +1,14 @@
+{
+  "name": "mascotas-virtuales-api",
+  "version": "1.0.0",
+  "description": "Monorepo: API REST de Mascotas Virtuales con Express/MongoDB + React/Vite",
+  "scripts": {
+    "start": "concurrently \"npm run back\" \"npm run front\"",
+    "back": "cd Back && npm run dev",
+    "front": "cd Front && npm run dev",
+    "install:all": "npm install && cd Back && npm install && cd ../Front && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
